@@ -1,0 +1,25 @@
+{
+  "name": "stripe",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "preinstall": "npx only-allow pnpm || exit 1",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "seed": "ts-node stripe/setupProducts.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.20.0",
+  "dependencies": {
+    "@types/stripe-v2": "^2.0.6",
+    "dotenv": "^17.2.3",
+    "stripe": "^20.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.1.6"
+  }
+}
